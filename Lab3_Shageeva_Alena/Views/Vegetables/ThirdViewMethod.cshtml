@@ -1,0 +1,18 @@
+﻿@model IEnumerable<System.Linq.IGrouping<string, Lab3_Shageeva_Alena.Models.Vegetable>>
+<div style="margin: 20px 0; text-align: center;">
+    <a href="/Vegetables/FirstViewMethod" style="display: inline-block; padding: 10px 20px; margin: 0 5px; background-color: #3498db; color: white; text-decoration: none; border-radius: 5px;"> Обычный список</a>
+    <a href="/Vegetables/SecondViewMethod" style="display: inline-block; padding: 10px 20px; margin: 0 5px; background-color: #2ecc71; color: white; text-decoration: none; border-radius: 5px;">Сортировка по алфавиту</a>
+    <a href="/Vegetables/ThirdViewMethod" style="display: inline-block; padding: 10px 20px; margin: 0 5px; background-color: #e74c3c; color: white; text-decoration: none; border-radius: 5px;"> Группировка</a>
+</div>
+<h2>Овощи, сгруппированные по первой букве</h2>
+
+@foreach (var group in Model)
+{
+    <h3>Буква: @group.Key</h3>
+    <ul>
+        @foreach (var item in group)
+        {
+            <li>@item.Name</li>
+        }
+    </ul>
+}

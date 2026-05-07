@@ -1,0 +1,20 @@
+﻿@model IEnumerable<Lab3_Shageeva_Alena.Models.Vegetable>
+<div style="margin: 20px 0; text-align: center;">
+    <a href="/Vegetables/FirstViewMethod" style="display: inline-block; padding: 10px 20px; margin: 0 5px; background-color: #3498db; color: white; text-decoration: none; border-radius: 5px;">Обычный список</a>
+    <a href="/Vegetables/SecondViewMethod" style="display: inline-block; padding: 10px 20px; margin: 0 5px; background-color: #2ecc71; color: white; text-decoration: none; border-radius: 5px;"> Сортировка по алфавиту</a>
+    <a href="/Vegetables/ThirdViewMethod" style="display: inline-block; padding: 10px 20px; margin: 0 5px; background-color: #e74c3c; color: white; text-decoration: none; border-radius: 5px;"> Группировка</a>
+</div>
+
+<h2>Список овощей (отсортированный)</h2>
+
+<table border="1">
+    <tr>
+        <th>Название</th>
+    </tr>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Name</td>
+        </tr>
+    }
+</table>
